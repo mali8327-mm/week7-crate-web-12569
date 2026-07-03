@@ -1,0 +1,51 @@
+body {
+    font-family: Sarabun, sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+}
+
+/*Glassmorphism สำหรับ navbar */
+.glass-nav {
+    background-color: rgba(255, 255, 255, 0.085);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/*Hero section */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    min-height: 100%;
+    background:  url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero-section::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(33, 37, 41, 0.75);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* ปรับเเต่งความสูงของ slider ข่าวสาร */
+.news-carousel .carousel-item {
+    height: 400px;
+}
+
+.news-carousel .carousel-item img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+/*ตกเเต่ง ใน Si
